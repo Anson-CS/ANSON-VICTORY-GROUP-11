@@ -1,0 +1,12 @@
+
+Patient_ID,Name,Age,Gender,Department,Admission_Date,Discharge_Date,Diagnosis,Bill_Amount
+1,John Doe,45,M,Cardiology,2025-07-01,2025-07-10,Heart Disease,1200
+2,Jane Smith,30,F,Neurology,2025-07-05,2025-07-12,Migraine,800
+3,Mark Lee,65,M,Orthopedics,2025-07-07,2025-07-15,Fracture,1500
+4,Susan Brown,50,F,Cardiology,2025-07-10,2025-07-18,Arrhythmia,2000
+5,Tom Harris,40,M,General,2025-07-11,2025-07-14,Flu,500
+6,Emily Davis,55,F,Neurology,2025-07-15,2025-07-22,Stroke,2500
+7,Michael Scott,29,M,Orthopedics,2025-07-17,2025-07-21,Sprain,600
+8,Linda Green,70,F,Cardiology,2025-07-18,2025-07-30,Heart Failure,3000
+9,Chris White,33,M,General,2025-07-20,2025-07-24,Infection,700
+10,Amy Black,47,F,Orthopedics,2025-07-22,2025-07-29,Dislocation,1100
